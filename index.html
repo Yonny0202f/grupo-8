@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumora | Tecnología para mejorar la vida cotidiana</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<nav class="nav"><div class="container nav-inner"><a class="brand" href="#inicio">Lumora<span></span></a>
+<div class="nav-links"><a href="#nosotros">Nosotros</a><a href="#juego">Juego</a><a href="#equipo">Equipo</a><a class="btn" href="#equipo">Ver portafolios</a></div></div></nav>
+<main>
+<header class="hero" id="inicio"><div class="container hero-grid"><div>
+<span class="eyebrow">Iniciativa estudiantil · Tecnología con propósito</span>
+<h1>Tecnología para <em>vivir mejor.</em></h1>
+<p>Lumora nace como una iniciativa académica que explora cómo la tecnología puede acompañarnos en los pequeños retos de cada día: cuidar nuestro entorno, proteger nuestra información, crear soluciones útiles y hacer más sencillas nuestras rutinas.</p>
+<div class="hero-actions"><a class="btn" href="#equipo">Conocer al equipo</a><a class="btn soft" href="#juego">Jugar al número secreto</a></div></div>
+<div class="hero-art" aria-label="Composición abstracta en colores pasteles"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+<div class="art-card"><strong>Pequeñas soluciones. Una vida más sencilla.</strong><span>Creamos, aprendemos y compartimos ideas desde distintas áreas de la tecnología.</span></div></div></div></header>
+
+<section id="nosotros"><div class="container"><div class="section-head"><span class="eyebrow">Sobre Lumora</span><h2>Una misma idea, distintas formas de aportar.</h2>
+<p>Cada integrante trabaja un área diferente, pero todos partimos de una misma pregunta: ¿cómo podemos usar la tecnología de una forma más humana, útil y cercana?</p></div>
+<div class="grid-3">
+<article class="value-card"><div class="icon">🌱</div><h3>Bienestar y entorno</h3><p>Buscamos ideas que ayuden a mejorar la relación entre las personas, sus hábitos y el medio ambiente.</p></article>
+<article class="value-card"><div class="icon">🛡️</div><h3>Seguridad digital</h3><p>Promovemos el uso responsable de la tecnología y el cuidado de la información personal.</p></article>
+<article class="value-card"><div class="icon">💡</div><h3>Soluciones útiles</h3><p>Convertimos necesidades cotidianas en ideas de aplicaciones, herramientas y proyectos digitales.</p></article>
+</div></div></section>
+
+<section id="juego"><div class="container"><div class="section-head"><span class="eyebrow">Zona interactiva</span><h2>El número secreto</h2>
+<p>Una pequeña demostración de lógica e interacción con JavaScript integrada dentro de la página principal.</p></div>
+<div class="game-wrap"><div class="game-card"><h3>¿Puedes adivinarlo?</h3><p>Estoy pensando en un número del <strong>1 al 50</strong>.</p>
+<div class="game-controls"><input id="guess" type="number" min="1" max="50" placeholder="Tu número"><button class="btn" onclick="guessNumber()">Probar</button><button class="btn outline" onclick="resetGame()">Reiniciar</button></div>
+<div id="gameMsg" class="game-msg">Escribe tu primera respuesta.</div><div class="small-note">Intentos: <strong id="tries">0</strong></div></div>
+<div class="game-help"><h3>¿Cómo funciona?</h3><ol><li>La página genera un número aleatorio entre 1 y 50.</li><li>El jugador escribe un número e intenta adivinarlo.</li><li>El sistema indica si debe subir o bajar.</li><li>Cuando acierta, puede reiniciar y jugar otra vez.</li></ol>
+<p class="small-note">Este juego se puede adaptar si el profesor pide otro rango o reglas distintas.</p></div></div></div></section>
+
+<section id="equipo"><div class="container"><div class="section-head"><span class="eyebrow">Nuestro equipo</span><h2>Cuatro perspectivas conectadas por un mismo propósito.</h2>
+<p>Cada tarjeta lleva a un portafolio personal, escrito en primera persona y con una estética pastel diferente.</p></div>
+<div class="team-grid">
+<article class="member"><img src="assets/jhaynel.jpeg" alt="Foto de Jhaynel Gabriel Pérez Martínez"><div class="member-body"><h3>Jhaynel Gabriel Pérez Martínez</h3><div class="meta">24-SISN-2-051</div><span class="pill" style="background:#f0e9f7;color:#5b496d">Medio ambiente y tecnología</span><br><a class="go" href="portfolios/jhaynel.html">Explorar portafolio →</a></div></article>
+<article class="member"><img src="assets/yonny.jpeg" alt="Foto de Yonny Ariel López"><div class="member-body"><h3>Yonny Ariel López</h3><div class="meta">24-SISM-2-050</div><span class="pill" style="background:#e8f3e6;color:#345643">Medio ambiente y bienestar</span><br><a class="go" href="portfolios/yonny.html">Explorar portafolio →</a></div></article>
+<article class="member"><img src="assets/grimaldi.jpeg" alt="Foto de Grimaldi De Jesus Peguero"><div class="member-body"><h3>Grimaldi De Jesus Peguero</h3><div class="meta">24-SISN-2-02</div><span class="pill" style="background:#e8f4fb;color:#365c70">Ciberseguridad</span><br><a class="go" href="portfolios/grimaldi.html">Explorar portafolio →</a></div></article>
+<article class="member"><img src="assets/marcos.jpeg" alt="Foto de Marcos Saúl Núñez Raposo"><div class="member-body"><h3>Marcos Saúl Núñez Raposo</h3><div class="meta">24-SISN-2-052</div><span class="pill" style="background:#fbece4;color:#744f40">Desarrollo de aplicaciones</span><br><a class="go" href="portfolios/marcos.html">Explorar portafolio →</a></div></article>
+</div></div></section></main>
+<footer class="footer"><div class="container footer-inner"><strong>Lumora · Tecnología que acompaña tu día.</strong><span>Proyecto académico · Tecnología para mejorar la vida cotidiana</span></div></footer>
+<script src="script.js"></script></body></html>
