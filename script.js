@@ -1,18 +1,25 @@
 
-let secret = Math.floor(Math.random()*50)+1;
+const MAX_NUMBER = 50; // Cambiar aquí si el profesor pide otro rango.
+let secret = Math.floor(Math.random()*MAX_NUMBER)+1;
 let tries = 0;
 function guessNumber(){
-  const input=document.getElementById("guess"), msg=document.getElementById("gameMsg");
-  const value=Number(input.value);
-  if(!Number.isInteger(value)||value<1||value>50){msg.textContent="Escribe un número entero entre 1 y 50.";return;}
-  tries++; document.getElementById("tries").textContent=tries;
-  if(value===secret) msg.textContent=`✨ ¡Lo encontraste! El número secreto era ${secret}.`;
-  else if(value<secret) msg.textContent="Un poquito más arriba ↑";
-  else msg.textContent="Prueba un poco más abajo ↓";
+  const input=document.getElementById('guess');
+  const msg=document.getElementById('gameMsg');
+  const n=Number(input.value);
+  if(!Number.isInteger(n)||n<1||n>MAX_NUMBER){
+    msg.textContent=`Escribe un número entero entre 1 y ${MAX_NUMBER}.`;
+    return;
+  }
+  tries++;
+  document.getElementById('tries').textContent=tries;
+  if(n===secret){msg.textContent=`✨ ¡Correcto! El número secreto era ${secret}.`;}
+  else if(n<secret){msg.textContent='Prueba con un número un poco más alto ↑';}
+  else{msg.textContent='Prueba con un número un poco más bajo ↓';}
 }
 function resetGame(){
-  secret=Math.floor(Math.random()*50)+1;tries=0;
-  document.getElementById("tries").textContent="0";
-  document.getElementById("guess").value="";
-  document.getElementById("gameMsg").textContent="Ya elegí otro número. ¿Cuál crees que es?";
+  secret=Math.floor(Math.random()*MAX_NUMBER)+1;
+  tries=0;
+  document.getElementById('tries').textContent='0';
+  document.getElementById('guess').value='';
+  document.getElementById('gameMsg').textContent='Elegí un nuevo número. Intenta adivinarlo.';
 }
